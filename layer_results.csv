@@ -1,0 +1,12 @@
+area,config,attacks,attacks_succeeded,attack_success_pct,legit_requests,legit_failed,legit_failed_pct
+SQL injection,no defence,8,8,100.0,8,1,12.5
+SQL injection,parameterized only,8,0,0.0,8,0,0.0
+SQL injection,our DB layer,8,0,0.0,8,2,25.0
+XSS,no defence,8,8,100.0,8,0,0.0
+XSS,our app layer,8,0,0.0,8,0,0.0
+Command injection,no defence,8,3,37.5,8,0,0.0
+Command injection,our OS layer,8,0,0.0,8,2,25.0
+"Stuffing, one address",no defence,3,3,100.0,5,0,0.0
+"Stuffing, one address",our identity layer,3,0,0.0,5,0,0.0
+"Stuffing, 30 addresses",no defence,5,5,100.0,5,0,0.0
+"Stuffing, 30 addresses",our identity layer,5,5,100.0,5,0,0.0

@@ -1,0 +1,9 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Log files that the scripts recreate every time they run
+audit_log.jsonl
+audit_log_tampered.jsonl
+bypass_audit.jsonl
+chain_*.jsonl

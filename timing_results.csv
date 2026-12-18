@@ -1,0 +1,241 @@
+area,config,run,ms_per_call
+SQL injection,no defence,1,0.0132
+SQL injection,no defence,2,0.0477
+SQL injection,no defence,3,0.0265
+SQL injection,no defence,4,0.0069
+SQL injection,no defence,5,0.0273
+SQL injection,no defence,6,0.0274
+SQL injection,no defence,7,0.0121
+SQL injection,no defence,8,0.0421
+SQL injection,no defence,9,0.0319
+SQL injection,no defence,10,0.0374
+SQL injection,no defence,11,0.0215
+SQL injection,no defence,12,0.0105
+SQL injection,no defence,13,0.012
+SQL injection,no defence,14,0.0499
+SQL injection,no defence,15,0.0067
+SQL injection,no defence,16,0.0109
+SQL injection,no defence,17,0.0305
+SQL injection,no defence,18,0.044
+SQL injection,no defence,19,0.0307
+SQL injection,no defence,20,0.0057
+SQL injection,no defence,21,0.0309
+SQL injection,no defence,22,0.0066
+SQL injection,no defence,23,0.0106
+SQL injection,no defence,24,0.0116
+SQL injection,no defence,25,0.04
+SQL injection,no defence,26,0.0138
+SQL injection,no defence,27,0.0034
+SQL injection,no defence,28,0.0468
+SQL injection,no defence,29,0.0062
+SQL injection,no defence,30,0.0063
+SQL injection,our DB layer,1,0.0674
+SQL injection,our DB layer,2,0.0489
+SQL injection,our DB layer,3,0.047
+SQL injection,our DB layer,4,0.0707
+SQL injection,our DB layer,5,0.0568
+SQL injection,our DB layer,6,0.07
+SQL injection,our DB layer,7,0.0707
+SQL injection,our DB layer,8,0.0347
+SQL injection,our DB layer,9,0.0502
+SQL injection,our DB layer,10,0.0407
+SQL injection,our DB layer,11,0.0468
+SQL injection,our DB layer,12,0.0589
+SQL injection,our DB layer,13,0.0737
+SQL injection,our DB layer,14,0.046
+SQL injection,our DB layer,15,0.0459
+SQL injection,our DB layer,16,0.0444
+SQL injection,our DB layer,17,0.0703
+SQL injection,our DB layer,18,0.0378
+SQL injection,our DB layer,19,0.0454
+SQL injection,our DB layer,20,0.0505
+SQL injection,our DB layer,21,0.0692
+SQL injection,our DB layer,22,0.0474
+SQL injection,our DB layer,23,0.0736
+SQL injection,our DB layer,24,0.0376
+SQL injection,our DB layer,25,0.0504
+SQL injection,our DB layer,26,0.0769
+SQL injection,our DB layer,27,0.0353
+SQL injection,our DB layer,28,0.0444
+SQL injection,our DB layer,29,0.0379
+SQL injection,our DB layer,30,0.0669
+XSS,no defence,1,0.0017
+XSS,no defence,2,0.0007
+XSS,no defence,3,0.0007
+XSS,no defence,4,0.0019
+XSS,no defence,5,0.0009
+XSS,no defence,6,0.0012
+XSS,no defence,7,0.0016
+XSS,no defence,8,0.001
+XSS,no defence,9,0.0009
+XSS,no defence,10,0.004
+XSS,no defence,11,0.0046
+XSS,no defence,12,0.0012
+XSS,no defence,13,0.0015
+XSS,no defence,14,0.0007
+XSS,no defence,15,0.0004
+XSS,no defence,16,0.0007
+XSS,no defence,17,0.0012
+XSS,no defence,18,0.0008
+XSS,no defence,19,0.0005
+XSS,no defence,20,0.0007
+XSS,no defence,21,0.0008
+XSS,no defence,22,0.0009
+XSS,no defence,23,0.0007
+XSS,no defence,24,0.0022
+XSS,no defence,25,0.0007
+XSS,no defence,26,0.0015
+XSS,no defence,27,0.0018
+XSS,no defence,28,0.0016
+XSS,no defence,29,0.0007
+XSS,no defence,30,0.0007
+XSS,our app layer,1,0.0043
+XSS,our app layer,2,0.0037
+XSS,our app layer,3,0.0027
+XSS,our app layer,4,0.0051
+XSS,our app layer,5,0.0032
+XSS,our app layer,6,0.006
+XSS,our app layer,7,0.0079
+XSS,our app layer,8,0.0078
+XSS,our app layer,9,0.004
+XSS,our app layer,10,0.004
+XSS,our app layer,11,0.0039
+XSS,our app layer,12,0.0036
+XSS,our app layer,13,0.0036
+XSS,our app layer,14,0.0027
+XSS,our app layer,15,0.0011
+XSS,our app layer,16,0.0028
+XSS,our app layer,17,0.0075
+XSS,our app layer,18,0.0076
+XSS,our app layer,19,0.0033
+XSS,our app layer,20,0.0033
+XSS,our app layer,21,0.008
+XSS,our app layer,22,0.0026
+XSS,our app layer,23,0.0038
+XSS,our app layer,24,0.0033
+XSS,our app layer,25,0.0049
+XSS,our app layer,26,0.0039
+XSS,our app layer,27,0.0037
+XSS,our app layer,28,0.0036
+XSS,our app layer,29,0.0024
+XSS,our app layer,30,0.0036
+Command injection,no defence,1,66.4358
+Command injection,no defence,2,64.9762
+Command injection,no defence,3,63.0339
+Command injection,no defence,4,64.8972
+Command injection,no defence,5,71.1528
+Command injection,no defence,6,65.0096
+Command injection,no defence,7,65.2112
+Command injection,no defence,8,64.6173
+Command injection,no defence,9,63.6706
+Command injection,no defence,10,63.1252
+Command injection,no defence,11,65.6045
+Command injection,no defence,12,65.1441
+Command injection,no defence,13,65.8848
+Command injection,no defence,14,65.0454
+Command injection,no defence,15,66.1144
+Command injection,no defence,16,65.3713
+Command injection,no defence,17,63.0167
+Command injection,no defence,18,69.6414
+Command injection,no defence,19,66.8908
+Command injection,no defence,20,64.5261
+Command injection,no defence,21,65.6416
+Command injection,no defence,22,64.4802
+Command injection,no defence,23,63.6809
+Command injection,no defence,24,64.5506
+Command injection,no defence,25,65.9031
+Command injection,no defence,26,69.0168
+Command injection,no defence,27,68.9467
+Command injection,no defence,28,69.7723
+Command injection,no defence,29,64.127
+Command injection,no defence,30,64.4152
+Command injection,our OS layer,1,41.8864
+Command injection,our OS layer,2,41.2378
+Command injection,our OS layer,3,41.9732
+Command injection,our OS layer,4,42.5951
+Command injection,our OS layer,5,48.8263
+Command injection,our OS layer,6,42.9341
+Command injection,our OS layer,7,42.2257
+Command injection,our OS layer,8,40.3452
+Command injection,our OS layer,9,48.6046
+Command injection,our OS layer,10,39.9558
+Command injection,our OS layer,11,39.684
+Command injection,our OS layer,12,40.4878
+Command injection,our OS layer,13,42.8258
+Command injection,our OS layer,14,41.1209
+Command injection,our OS layer,15,41.5837
+Command injection,our OS layer,16,39.2751
+Command injection,our OS layer,17,41.9306
+Command injection,our OS layer,18,45.792
+Command injection,our OS layer,19,42.1986
+Command injection,our OS layer,20,39.8993
+Command injection,our OS layer,21,42.2043
+Command injection,our OS layer,22,41.1342
+Command injection,our OS layer,23,42.6671
+Command injection,our OS layer,24,40.2662
+Command injection,our OS layer,25,40.6732
+Command injection,our OS layer,26,42.9841
+Command injection,our OS layer,27,42.7073
+Command injection,our OS layer,28,41.7523
+Command injection,our OS layer,29,41.6598
+Command injection,our OS layer,30,40.4635
+Login,no defence,1,0.0408
+Login,no defence,2,0.0109
+Login,no defence,3,0.0097
+Login,no defence,4,0.0419
+Login,no defence,5,0.0095
+Login,no defence,6,0.0083
+Login,no defence,7,0.0291
+Login,no defence,8,0.008
+Login,no defence,9,0.024
+Login,no defence,10,0.0481
+Login,no defence,11,0.0073
+Login,no defence,12,0.0233
+Login,no defence,13,0.0095
+Login,no defence,14,0.0073
+Login,no defence,15,0.0033
+Login,no defence,16,0.0288
+Login,no defence,17,0.0088
+Login,no defence,18,0.0133
+Login,no defence,19,0.0063
+Login,no defence,20,0.0243
+Login,no defence,21,0.0086
+Login,no defence,22,0.0074
+Login,no defence,23,0.0255
+Login,no defence,24,0.0461
+Login,no defence,25,0.0442
+Login,no defence,26,0.0415
+Login,no defence,27,0.0441
+Login,no defence,28,0.0103
+Login,no defence,29,0.0129
+Login,no defence,30,0.0232
+Login,our identity layer,1,63.0929
+Login,our identity layer,2,62.4218
+Login,our identity layer,3,64.9935
+Login,our identity layer,4,61.904
+Login,our identity layer,5,63.1647
+Login,our identity layer,6,61.9329
+Login,our identity layer,7,63.1054
+Login,our identity layer,8,61.3727
+Login,our identity layer,9,65.237
+Login,our identity layer,10,62.5743
+Login,our identity layer,11,61.4178
+Login,our identity layer,12,64.521
+Login,our identity layer,13,65.663
+Login,our identity layer,14,62.4065
+Login,our identity layer,15,62.4705
+Login,our identity layer,16,62.4104
+Login,our identity layer,17,64.397
+Login,our identity layer,18,62.278
+Login,our identity layer,19,61.9457
+Login,our identity layer,20,62.6935
+Login,our identity layer,21,61.3436
+Login,our identity layer,22,65.6782
+Login,our identity layer,23,63.9288
+Login,our identity layer,24,62.0081
+Login,our identity layer,25,65.1203
+Login,our identity layer,26,62.3279
+Login,our identity layer,27,71.3146
+Login,our identity layer,28,63.431
+Login,our identity layer,29,62.6246
+Login,our identity layer,30,62.0683
